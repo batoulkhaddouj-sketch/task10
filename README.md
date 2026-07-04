@@ -7,3 +7,4 @@
 2. شغل المشروع باستخدام:
    ```bash
    docker-compose up --build
+   "للتشغيل، يرجى إنشاء ملف .env وإضافة القيم التالية فيه: MONGODB_URI, CLOUDINARY_CLOUD_NAME, CLOUDINARY_API_KEY, CLOUDINARY_API_SECRET 
